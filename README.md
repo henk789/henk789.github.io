@@ -1,130 +1,22 @@
-# Astro Boilerplate with TypeScript and Tailwind CSS [![Twitter](https://img.shields.io/twitter/url/https/twitter.com/cloudposse.svg?style=social&label=Follow%20%40Ixartz)](https://twitter.com/ixartz)
+# Hendrik Kraß
 
-🚀 Astro Boilerplate is starter code for your blog or portfolio based on Astro
-with Tailwind CSS 3.0. ⚡️ Made with Astro, TypeScript, ESLint, Prettier,
-Tailwind CSS.
+Open [index.html](index.html) directly in a browser. The academic website is static and needs no install, build, external fonts or API credentials.
 
-Clone this project and use it to create your own Astro blog. You can check the
-[Astro templates demo](https://creativedesignsguru.com/demo/astro-boilerplate/).
+## Making changes
 
-## Features
+- Edit the research statement, profile links, publications and experience in [index.html](index.html).
+- For a new paper, copy a publication article, give it a unique ID and update its links, authors, venue, year and summary. Add a corresponding entry to `references` in [site.js](site.js) for the BibTeX button. Include a complete `authors` field if the visible list is abbreviated.
+- The “Show email” button beside the profile links reveals an encoded email address on demand. This discourages basic address harvesting. Visitors without JavaScript can use the university contact page.
+- To start the blog, create a static HTML post under `posts/`, add a dated link to the list in `#writing`, remove the section’s `hidden` attribute and add a navigation link to `#writing`.
+- [style.css](style.css) controls layout and both color schemes. Each paper’s expandable details include a figure, a link to its original source and the license. The ChemRxiv figure comes from version 1 while the citation points to version 2. The [portrait](assets/hendrik.jpg) comes from the [University of Stuttgart staff profile](https://www.ki.uni-stuttgart.de/institute/team/Krass/). DM Sans is bundled with its [SIL Open Font License](assets/fonts/dmsans-OFL.txt).
 
-A complete Blog feature:
+## Hosting
 
-- 🎈 Syntax Highlighting
-- 🤖 SEO friendly with sitemap.xml and robots.txt
-- ⚙️ RSS feed
-- 📖 Pagination
-- 🌈 Include a dark blog theme
-- ⬇️ Markdown
-- 📦 Image lazy loading
-- 💎 Responsive design
+GitHub Pages serves the root of `main` at <https://henk789.github.io/>. Review the draft before merging and pushing to `main`. Keep `.nojekyll`, the root HTML, CSS and JavaScript files, and `assets/` together. The old Astro starter in `src/` and `public/` is unrelated to the static page and its sample posts are not linked.
 
-Developer experience first:
+## Publication notes
 
-- 🔥 Astro
-- 🎨 Tailwind CSS with aspect ratio and typography plugin
-- 🎉 TypeScript
-- ✏️ ESLint compatible with .astro files
-- 🛠 Prettier compatible with .astro files
-- 🦊 Husky
-- 🚫 lint-staged
-- 🚨 Commitlint
-- 🔧 One-click deploy on Netlify (or, manual if you prefer)
-
-ESLint with:
-
-- Airbnb styled guide
-- TypeScript compatible
-- Astro compatible
-- Automatically remove unused imports
-- Import sorting
-- Tailwind CSS plugin
-
-### Philosophy
-
-- Minimal code
-- SEO-friendly
-- 🚀 Production-ready
-
-### Requirements
-
-- Node.js and npm
-
-#### Optional
-
-- [nvm](https://github.com/nvm-sh/nvm)
-- [volta](https://volta.sh/)
-
-While Astro-boilerplate should work with the latest Node version, it has been
-tested with the versions in .nvmrc & the bottom of package.json. At current
-writing, that's Node v16.15.1
-
-### Getting started
-
-Run the following command on your local environment:
-
-``` bash
-git clone --depth=1 https://github.com/ixartz/Astro-boilerplate
-cd my-project-name
-npm install
-```
-
-Then, you can run locally in development mode with live reload:
-
-``` bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your favorite browser
-to see your project.
-
-### Deploy to production (manual)
-
-You can create an optimized production build with:
-
-```shell
-npm run build
-```
-
-Now, your blog is ready to be deployed. All generated files are located at
-`dist` folder, which you can deploy the folder to any hosting service you
-prefer.
-
-### Deploy to Netlify
-
-Clone this repository on own GitHub account and deploy to Netlify:
-
-[![Netlify Deploy button](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/ixartz/Astro-boilerplate)
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command           | Action                                       |
-|:----------------  |:-------------------------------------------- |
-| `npm install`     | Installs dependencies                        |
-| `npm run dev`     | Starts local dev server at `localhost:3000`  |
-| `npm run build`   | Build your production site to `./dist/`      |
-| `npm run preview` | Preview your build locally, before deploying |
-| `npm run clean`   | Remove `./dist` folder                       |
-| `npm run lint`    | Run ESLint and report styling error          |
-
-### Contributions
-
-Everyone is welcome to contribute to this project.
-Feel free to open an issue if you have question or found a bug.
-
-### Additional Checks
-
-This README.md was linted with
-[markdownlint](https://github.com/igorshubovych/markdownlint-cli)
-
-### License
-
-Licensed under the MIT License, Copyright © 2022
-
----
-
-Made with ♥ by [CreativeDesignsGuru](https://creativedesignsguru.com)
-[![Twitter](https://img.shields.io/twitter/url/https/twitter.com/cloudposse.svg?style=social&label=Follow%20%40Ixartz)](https://twitter.com/ixartz)
+- [GLASS](https://arxiv.org/abs/2609.37158) is a preprint.
+- [MOFSimBench](https://doi.org/10.1038/s41524-025-01872-3) appeared online in December 2025. The citation uses the journal’s volume year, 2026.
+- The [zeolite adsorption preprint](https://doi.org/10.26434/chemrxiv.15004133/v2) uses the revised title and DOI from version 2.
+- The [Matter perspective](https://doi.org/10.1016/j.matt.2026.102748) lists all authors in BibTeX.

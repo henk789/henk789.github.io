@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hendrik Kraß | Machine Learning for Materials</title>
+  <meta name="description" content="Hendrik Kraß, doctoral researcher at the University of Stuttgart. I study generative models for atomistic systems, with a focus on scaling diffusion and flow models to metal–organic frameworks.">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.7 14A9 9 0 0 1 10 3.3 9 9 0 1 0 20.7 14Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="M1 9 12 4l11 5-11 5L1 9Zm4 2v6q7 5 14 0v-6m3-1v6"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 1.8h16q2.2 0 2.2 2.2v16q0 2.2-2.2 2.2H4q-2.2 0-2.2-2.2V4q0-2.2 2.2-2.2ZM5 9.5h3V19H5Zm1.5-4.9a1.75 1.75 0 1 0 .01 3.5 1.75 1.75 0 0 0-.01-3.5ZM10 9.5V19h3v-5c0-2.7 3.35-3 3.35 0v5h3v-5.8c0-4.8-4.8-4.8-6.5-2.6V9.5Z"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9a11.2 11.2 0 0 0-3.55 21.82c.56.1.76-.24.76-.54v-2.1c-3.1.69-3.76-1.31-3.76-1.31-.5-1.29-1.24-1.64-1.24-1.64-1-.7.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.61 1.2 3.25.92.1-.72.39-1.2.7-1.48-2.49-.28-5.1-1.24-5.1-5.53 0-1.22.43-2.22 1.15-3.01-.12-.28-.5-1.42.11-2.97 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.61 0c2.13-1.45 3.07-1.15 3.07-1.15.61 1.55.23 2.69.11 2.97.72.79 1.15 1.79 1.15 3.01 0 4.3-2.62 5.25-5.11 5.52.4.35.76 1.03.76 2.08v3.07c0 .3.2.64.77.54A11.2 11.2 0 0 0 12 .9Z"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+  </svg>
+
+  <header>
+    <nav aria-label="Main">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <!-- Add a link to #writing here when the first post is ready. -->
+    </nav>
+    <button class="theme" hidden aria-label="Dark mode" aria-pressed="false">
+      <svg aria-hidden="true"><use href="#moon"/></svg>
+    </button>
+  </header>
+
+  <main>
+    <section id="research" aria-label="Research statement">
+      <div class="intro">
+        <h1>Hendrik Kraß</h1>
+        <p class="role">Doctoral researcher at the <a href="https://www.ki.uni-stuttgart.de/institute/team/Krass/">University of Stuttgart</a></p>
+      </div>
+      <div class="portrait">
+        <img src="assets/hendrik.jpg" width="1280" height="852" alt="Hendrik Kraß">
+      </div>
+      <div class="statement">
+        <p>I work on generative models for atomistic systems in the <a href="https://mls-lab.org/">Machine Learning and Simulation Lab</a> with <a href="https://www.matlog.net/">Mathias Niepert</a>. I’m also a scholar at <a href="https://imprs.is.mpg.de/scholars">IMPRS-IS</a>.</p>
+        <p>How can we generate structures that are both physically plausible and novel? My focus is on scaling diffusion and flow models to large structures such as metal–organic frameworks (MOFs).</p>
+        <div class="contact">
+          <a href="https://scholar.google.com/citations?user=5EEyCkcAAAAJ"><svg aria-hidden="true"><use href="#cap"/></svg>Google Scholar</a>
+          <a href="https://github.com/henk789"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/hendrik-kra%C3%9F-5bb214240"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+          <button id="reveal-email" hidden><svg aria-hidden="true"><use href="#mail"/></svg>Show email</button>
+          <noscript><a href="https://www.ki.uni-stuttgart.de/institute/team/Krass/">Contact via university</a></noscript>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" aria-labelledby="papers-title">
+      <h2 id="papers-title">Publications</h2>
+      <article id="glass">
+        <p class="venue">arXiv <span>2026</span></p>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2609.37158">GLASS: Global Latent Aggregation with Slot-based Set Decoding for Scalable All-Atom Crystal Generation</a></h3>
+          <p class="authors"><strong>Hendrik Kraß</strong>, Seyed Mohamad Moosavi, Mathias Niepert</p>
+          <details>
+            <summary aria-label="Details for GLASS">Details</summary>
+            <div class="resources">
+              <a href="https://arxiv.org/pdf/2609.37158">PDF</a>
+              <a href="https://github.com/henk789/glass">Code</a>
+              <a href="https://huggingface.co/henk789/glass">Models</a>
+            </div>
+            <p>As the number of atoms in a crystal grows, it becomes harder for flow models to decide which starting particle should become which final atom. To break this symmetry, GLASS learns a global representation of the whole structure and decodes all atoms in parallel through a slot-based decoder. It generates crystals of up to 150 atoms per unit cell with high validity, though many valid MOF samples reproduce known structures.</p>
+            <figure>
+              <a href="assets/figures/glass.png">
+                <img src="assets/figures/glass.png" width="1500" height="798" loading="lazy"
+                     alt="The GLASS encoder pools a crystal into one latent vector. Learned slots decode atoms in parallel, and a separate head predicts the lattice.">
+              </a>
+              <figcaption>
+                <a href="https://arxiv.org/html/2609.37158v1#S3.F2">Kraß et al., arXiv v1, Fig. 2</a> ·
+                <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+              </figcaption>
+            </figure>
+          </details>
+        </div>
+      </article>
+      <article id="mofsimbench">
+        <p class="venue">npj Computational Materials <span>2026</span></p>
+        <div>
+          <h3><a href="https://doi.org/10.1038/s41524-025-01872-3">MOFSimBench: Evaluating Universal Machine Learning Interatomic Potentials in Metal-Organic Framework Molecular Modeling</a></h3>
+          <p class="authors"><strong>Hendrik Kraß</strong>, Ju Huang, Seyed Mohamad Moosavi</p>
+          <details>
+            <summary aria-label="Details for MOFSimBench">Details</summary>
+            <div class="resources">
+              <a href="https://doi.org/10.1038/s41524-025-01872-3">Paper</a>
+              <a href="https://github.com/AI4ChemS/mofsim-bench">Code</a>
+              <a href="https://arxiv.org/abs/2507.11806">arXiv</a>
+            </div>
+            <p>We compared more than 20 interatomic potentials on tasks ranging from crystal relaxation to predicting how guest molecules interact with a framework. The diversity of the training data, especially structures away from equilibrium, mattered more for performance than the choice of model architecture.</p>
+            <figure>
+              <a href="assets/figures/mofsimbench.png">
+                <img src="assets/figures/mofsimbench.png" width="2000" height="819" loading="lazy"
+                     alt="MOFSimBench connects four structural databases to machine-learned and classical models tested on five simulation tasks.">
+              </a>
+              <figcaption>
+                <a href="https://www.nature.com/articles/s41524-025-01872-3/figures/1">Kraß, Huang and Moosavi, npj Computational Materials, Fig. 1</a> ·
+                <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a>
+              </figcaption>
+            </figure>
+          </details>
+        </div>
+      </article>
+      <article id="adsorption">
+        <p class="venue">ChemRxiv <span>2026</span></p>
+        <div>
+          <h3><a href="https://doi.org/10.26434/chemrxiv.15004133/v2">Machine Learning Interatomic Potentials for Modeling Pharmaceutical Adsorption in Cation-Exchanged Zeolites: Benchmarks and Applications</a></h3>
+          <p class="authors">Sujon Kumar Mitro, <strong>Hendrik Kraß</strong>, Jakob Brauer, Michael Fischer</p>
+          <details>
+            <summary aria-label="Details for the zeolite adsorption study">Details</summary>
+            <div class="resources">
+              <a href="https://doi.org/10.26434/chemrxiv.15004133/v2">Paper</a>
+            </div>
+            <p>How accurately can a learned potential describe a drug molecule inside a porous crystal? We compared predictions from 27 potentials against electronic structure calculations and studied how water and the choice of cation affect adsorption in zeolites.</p>
+            <figure>
+              <a href="assets/figures/adsorption.png">
+                <img src="assets/figures/adsorption.png" width="1501" height="786" loading="lazy"
+                     alt="A guest molecule with a cation in a six-membered ring cluster and in a periodic zeolite framework.">
+              </a>
+              <figcaption>
+                <a href="https://doi.org/10.26434/chemrxiv.15004133/v1">Mitro et al., ChemRxiv v1, Fig. 2</a> ·
+                <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+              </figcaption>
+            </figure>
+          </details>
+        </div>
+      </article>
+      <article id="design">
+        <p class="venue">Matter <span>2026</span></p>
+        <div>
+          <h3><a href="https://doi.org/10.1016/j.matt.2026.102748">The Rise of Generative AI for Metal-Organic Framework Design and Synthesis</a></h3>
+          <p class="authors">Chenru Duan, Aditya Nandy, Shyam Chand Pal, Xin Yang, Wenhao Gao, Yuanqi Du, <strong>Hendrik Kraß</strong>, et al.</p>
+          <details>
+            <summary aria-label="Details for the Matter perspective">Details</summary>
+            <div class="resources">
+              <a href="https://doi.org/10.1016/j.matt.2026.102748">Paper</a>
+              <a href="https://arxiv.org/abs/2508.13197">arXiv</a>
+            </div>
+            <p>This perspective traces the path from proposing a framework with a generative model to making it in the lab. We discuss how computational screening and automated experiments can help identify structures that chemists can actually synthesize.</p>
+            <figure>
+              <a href="assets/figures/design.png">
+                <img src="assets/figures/design.png" width="1501" height="845" loading="lazy"
+                     alt="A framework is split into linkers and metal building units for recombination. Below are three approaches to generating new frameworks.">
+              </a>
+              <figcaption>
+                <a href="https://arxiv.org/pdf/2508.13197v1#page=9">Duan et al., arXiv v1, Fig. 3</a> ·
+                <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+              </figcaption>
+            </figure>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience" aria-labelledby="cv-title">
+      <h2 id="cv-title">Experience &amp; education</h2>
+      <dl>
+        <div>
+          <dt>2026 – present</dt>
+          <dd><h3>Doctoral researcher <span>· University of Stuttgart</span></h3>
+            <p>Flow matching and all-atom generation of crystalline materials in Mathias Niepert’s group.</p>
+          </dd>
+        </div>
+        <div>
+          <dt>Jun – Aug 2025</dt>
+          <dd><h3>Research stay <span>· University of Toronto</span></h3>
+            <p>Worked with Seyed Mohamad Moosavi on generating and characterizing metal–organic frameworks. Presented <a href="#mofsimbench">MOFSimBench</a> at the Accelerate Conference and later as a spotlight talk at the AI4Mat workshop at NeurIPS.</p>
+          </dd>
+        </div>
+        <div>
+          <dt>2023 – 2026</dt>
+          <dd><h3>M.Sc. Computer Science <span>· University of Tübingen</span></h3>
+            <p>Specialized in machine learning. My thesis explored latent diffusion and autoregressive refinement for all-atom structure generation.</p>
+          </dd>
+        </div>
+        <div>
+          <dt>2022 – 2023</dt>
+          <dd><h3>Research internships <span>· LIST and SCHOTT</span></h3>
+            <p>Studied interatomic potentials for sodium borosilicate glasses at the Luxembourg Institute of Science and Technology and SCHOTT. I presented the results at the <a href="https://www.dpg-verhandlungen.de/year/2023/conference/skm/part/mm/session/28/contribution/8">DPG Spring Meeting</a>.</p>
+          </dd>
+        </div>
+        <div>
+          <dt>2019 – 2022</dt>
+          <dd><h3>B.Sc. Computer Science <span>· University of Konstanz</span></h3>
+            <p>Specialized in data science. My thesis examined ultra-fast potentials for computing thermal conductivity using the Green–Kubo method.</p>
+          </dd>
+        </div>
+      </dl>
+    </section>
+
+    <!-- Writing is intentionally hidden until a post is ready. -->
+    <section id="writing" hidden>
+      <h2>Writing</h2>
+      <ul></ul>
+    </section>
+  </main>
+  <footer>
+    <a href="#top">Back to top <svg aria-hidden="true"><use href="#up"/></svg></a>
+  </footer>
+
+  <dialog aria-labelledby="cite-title">
+    <form method="dialog">
+      <h2 id="cite-title">BibTeX</h2>
+      <button aria-label="Close citation">×</button>
+    </form>
+    <pre tabindex="0"></pre>
+    <button id="copy" aria-live="polite">Copy BibTeX</button>
+  </dialog>
+</body>
+</html>

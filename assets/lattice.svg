@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 400" fill="none">
+  <defs>
+    <g id="cell">
+      <g stroke="currentColor" stroke-width="1.1">
+        <path d="M0 0 55-32 110 0v64L55 96 0 64Z M0 0l55 32 55-32M55 32v64"/>
+        <path d="M0 64 55-32 110 64Z" opacity=".58"/>
+        <path stroke-dasharray="3 4" d="M0 64 55 32 110 64 M55-32v64"/>
+      </g>
+      <g fill="currentColor">
+        <circle r="4"/><circle cx="55" cy="-32" r="3.4"/><circle cx="110" r="4"/>
+        <circle cx="110" cy="64" r="3.6"/><circle cx="55" cy="96" r="4"/>
+        <circle cy="64" r="4"/><circle cx="55" cy="32" r="5"/>
+      </g>
+    </g>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#809cce"/>
+    </pattern>
+  </defs>
+  <g opacity=".38" fill="url(#dots)">
+    <path d="M7 79h130v122H7zM290 201h155v125H290z"/>
+  </g>
+  <g color="#487ccc">
+    <use href="#cell" x="281" y="58" opacity=".35"/>
+    <use href="#cell" x="336" y="154" opacity=".22"/>
+    <use href="#cell" x="226" y="154" opacity=".48"/>
+    <use href="#cell" x="69" y="226" opacity=".4"/>
+    <use href="#cell" x="14" y="130" opacity=".21"/>
+    <path d="M124 322 179 354 234 322" stroke="currentColor" opacity=".24"/>
+    <circle cx="179" cy="354" r="3" fill="currentColor" opacity=".24"/>
+  </g>
+</svg>

@@ -1,0 +1,242 @@
+@font-face {
+  font-family: "DM Sans";
+  src: url("assets/fonts/dm-sans.woff2") format("woff2");
+  font-weight: 400 750;
+  font-display: swap;
+}
+
+:root {
+  --bg: #fdfdfc;
+  --ink: #172335;
+  --text: #364251;
+  --muted: #596778;
+  --accent: #265cb3;
+  --line: #dce1e6;
+  scroll-padding-top: 20px;
+}
+:root.dark {
+  color-scheme: dark;
+  --bg: #111922;
+  --ink: #f0f3f8;
+  --text: #ced7e3;
+  --muted: #a6b5c7;
+  --accent: #94bbff;
+  --line: #304050;
+}
+* { box-sizing: border-box }
+[hidden], .icons { display: none !important }
+body {
+  width: min(1056px, 88%);
+  margin: 0 auto;
+  font: 400 17px/1.6 "DM Sans", system-ui, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, dl, dd { margin: 0 }
+h1, h2, h3, strong { color: var(--ink) }
+h1, h2 { font-weight: 650; line-height: 1.13; letter-spacing: -.04em }
+h2 { font-size: 34px }
+h1 { font-size: clamp(52px, 5vw, 64px); letter-spacing: -.05em }
+h3 { text-wrap: pretty; font-size: 20px; font-weight: 650; line-height: 1.35; letter-spacing: -.02em }
+a, button, summary {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color .15s, background-color .15s;
+}
+a:hover, button:hover, summary:hover, p a { color: var(--accent) }
+p a:hover, footer a:hover { text-decoration: underline; text-underline-offset: .18em }
+button {
+  background: none;
+  padding: 0;
+  border: 0;
+  font: inherit;
+}
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px }
+svg {
+  width: 1.2em;
+  height: 1.2em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+header, nav, .contact, .resources, footer, form {
+  display: flex;
+  align-items: center;
+}
+header, footer { font-size: 15px; font-weight: 550 }
+header { height: 76px; border-bottom: 1px solid var(--line) }
+nav { gap: clamp(20px, 3vw, 40px) }
+.theme { margin-left: auto; padding: 10px 0 10px 10px; display: flex }
+.theme svg { width: 21px; height: 21px }
+
+#research {
+  display: grid;
+  grid-template-columns: 61% 1fr;
+  padding: 56px 0;
+  align-items: center;
+}
+.role { margin-top: 12px; font-size: 21px; letter-spacing: -.018em; color: var(--ink) }
+.role a { font-weight: 550 }
+.statement { margin-top: 24px; text-wrap: pretty; line-height: 1.68 }
+.statement p + p { margin-top: 14px }
+.portrait {
+  position: relative;
+  grid-area: 1 / 2 / 3 / 3;
+  display: grid;
+  place-items: center;
+  margin-left: 11%;
+  isolation: isolate;
+}
+.portrait::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 121%;
+  aspect-ratio: 460 / 400;
+  background: url(assets/lattice.svg) center / contain no-repeat;
+}
+.portrait img {
+  width: 72%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 0 0 7px var(--bg);
+}
+.contact { margin-top: 26px; gap: 28px; color: var(--ink); font-size: 15px; font-weight: 550 }
+.contact a, footer a, #reveal-email { display: inline-flex; align-items: center; gap: 8px }
+.contact svg { width: 20px; height: 20px; color: var(--accent) }
+#reveal-email { color: var(--muted) }
+#reveal-email:hover { color: var(--accent) }
+.contact a[href^="mailto:"] { overflow-wrap: anywhere; color: var(--accent) }
+
+main > section + section { padding: 44px 0 38px; border-top: 1px solid var(--line) }
+form { justify-content: space-between }
+article {
+  position: relative;
+  display: grid;
+  grid-template-columns: 21% 1fr;
+  gap: 32px;
+  padding: 28px 0;
+}
+article + article { border-top: 1px solid var(--line) }
+.venue { font-size: 15px; font-weight: 550; line-height: 1.45; padding-top: 2px }
+.venue span { display: block; color: var(--muted); font-weight: 400; margin-top: 3px }
+article h3, .authors { margin-right: 100px; text-wrap: pretty }
+article h3 { font-weight: 600; font-size: 19px; line-height: 1.4; text-wrap: balance }
+.authors { margin-top: 7px; font-size: 15px; color: var(--muted) }
+strong { font-weight: 600 }
+summary, .resources { color: var(--accent); font-size: 14px; font-weight: 550 }
+summary {
+  position: absolute;
+  right: 2px;
+  top: 21px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  list-style: none;
+}
+summary::-webkit-details-marker { display: none }
+summary::after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+details[open] summary::after { transform: translateY(2px) rotate(225deg) }
+.resources { margin: 14px 0; gap: 6px 22px; flex-wrap: wrap }
+.resources > :hover, summary:hover { color: var(--ink) }
+details p { font-size: 16px; max-width: 73ch }
+figure { margin: 20px 0 0; max-width: 680px }
+figure > a { display: block; cursor: zoom-in }
+figure img { display: block; width: 100%; height: auto; background: white; padding: 8px; border-radius: 4px }
+figcaption { margin-top: 8px; font-size: 13px; color: var(--muted) }
+figcaption a:hover { text-decoration: underline }
+#experience { padding-bottom: 55px }
+dl { margin-top: 36px }
+dl div { display: grid; grid-template-columns: 21% 1fr; gap: 32px }
+dl div + div { margin-top: 30px }
+dt { color: var(--muted); font-size: 15px; padding-top: 2px; font-variant-numeric: tabular-nums }
+dd h3 { font-size: 18px }
+dd span { font-weight: 450 }
+dd p { margin-top: 5px; font-size: 16px; text-wrap: pretty }
+footer { justify-content: flex-end; border-top: 1px solid var(--line); padding: 30px 0 50px; color: var(--muted) }
+dialog {
+  width: min(92%, 650px);
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
+  padding: 28px;
+  border-radius: 12px;
+}
+dialog::backdrop { background: rgb(10 19 30 / 48%) }
+dialog h2 { font-size: 32px }
+dialog form button { font-size: 26px; line-height: 1; padding: 5px }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 14px; margin: 24px 0 }
+#copy { border-radius: 6px; padding: 7px 15px; color: var(--bg); background-color: var(--ink); font-size: 15px }
+
+@media (max-width: 980px) {
+  body { width: 90% }
+  #research { grid-template-columns: 65% 1fr; padding: 54px 0 }
+  .portrait { margin-left: 8% }
+  .portrait img { width: 82% }
+  .role { font-size: 19px }
+  .contact { gap: 21px; flex-wrap: wrap }
+  article, dl div { gap: 24px }
+}
+@media (max-width: 800px) {
+  #research { grid-template-columns: 1fr 26%; row-gap: 22px; padding: 40px 0 }
+  .portrait { grid-area: 1 / 2 }
+  .statement { margin: 0; grid-column: 1 / -1 }
+  h1 { font-size: clamp(42px, 7.6vw, 59px) }
+  h2 { font-size: 30px }
+  h3 { font-size: 18px }
+  .role { font-size: 18px; max-width: 31ch; line-height: 1.4 }
+  article { display: block; padding: 24px 0 }
+  .venue { display: flex; flex-wrap: wrap; gap: 0 8px; margin: 0 80px 9px 0; padding: 0; font-size: 14px }
+  .venue span { margin-top: 0 }
+  .venue span::before { content: "·"; margin-right: 8px }
+  article h3, .authors { margin-right: 0 }
+  article h3 { font-size: 18px; text-wrap: pretty }
+  summary { top: 14px }
+  .resources { gap: 4px 16px }
+}
+@media (max-width: 620px) {
+  body { font-size: 16px; width: 89% }
+  header { height: 69px; font-size: 13px }
+  .theme svg { width: 18px; height: 18px }
+  nav { gap: clamp(12px, 4vw, 24px) }
+  #research { padding: 36px 0; grid-template-columns: 68% 32% }
+  h1 { font-size: clamp(30px, 8.7vw, 48px) }
+  .role { margin-top: 9px; font-size: 16px; max-width: 22ch }
+  .role a { display: inline-block }
+  .portrait { margin: 0 }
+  .portrait::before { width: 124% }
+  .portrait img { width: 88%; box-shadow: 0 0 0 3px var(--bg) }
+  .contact { margin-top: 20px; gap: 10px clamp(10px, 4vw, 20px); font-size: 14px }
+  .contact svg { width: 17px; height: 17px }
+  .contact a, #reveal-email { gap: 5px }
+  main > section + section { padding: 32px 0 18px }
+  dl div { display: block }
+  .authors { font-size: 14px }
+  dl { margin-top: 25px }
+  dt { font-size: 14px; margin-bottom: 5px }
+  footer { font-size: 13px }
+}
+@media (max-width: 473px) {
+  .contact { display: grid; grid-template-columns: max-content 1fr; gap: 12px 32px }
+  .contact a[href^="mailto:"] { grid-column: 1 / -1 }
+}
+@media (max-width: 370px) {
+  header { font-size: 12px }
+  nav { gap: 10px }
+  .role { font-size: 14px }
+  .contact { font-size: 12px }
+}
