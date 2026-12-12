@@ -12,7 +12,7 @@ Open [index.html](index.html) directly in a browser. The academic website is sta
 
 ## Hosting
 
-GitHub Pages serves the root of `main` at <https://henk789.github.io/>. Review the draft before merging and pushing to `main`. Keep `.nojekyll`, the root HTML, CSS and JavaScript files, and `assets/` together. The old Astro starter in `src/` and `public/` is unrelated to the static page and its sample posts are not linked.
+[GitHub Pages](https://henk789.github.io/) publishes the root of `main` on each push. Keep `.nojekyll`, the root HTML, CSS and JavaScript files, and `assets/` together. The site runs directly from these files without a build step.
 
 ## Publication notes
 
